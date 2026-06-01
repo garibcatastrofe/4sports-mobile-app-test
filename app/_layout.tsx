@@ -10,18 +10,34 @@ function RootNavigator() {
   const { mode, theme } = useTheme();
 
   return (
-    <View
-      style={{
-        flex: 1,
-        backgroundColor: theme.background,
-      }}
-    >
-      <Stack screenOptions={{ animation: "fade" }}>
+    <View style={{ backgroundColor: theme.background, flex: 1 }}>
+      <Stack screenOptions={{ animation: "none" }}>
         <Stack.Screen name="login" options={{ headerShown: false }} />
         <Stack.Screen name="register" options={{ headerShown: false }} />
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen
           name="profile-organizer"
+          options={{
+            headerShown: true,
+            headerStyle: {
+              backgroundColor: theme.surface,
+            },
+            headerShadowVisible: false,
+            headerTitle: "Perfil",
+            headerTintColor: theme.ink,
+            headerTitleStyle: { fontFamily: "DMSans_400Regular" },
+            headerLeft: () => (
+              <Pressable
+                onPress={() => router.back()}
+                style={{ marginRight: 34 }}
+              >
+                <ArrowLeft size={24} color={theme.ink} />
+              </Pressable>
+            ),
+          }}
+        />
+        <Stack.Screen
+          name="profile-player"
           options={{
             headerShown: true,
             headerStyle: {

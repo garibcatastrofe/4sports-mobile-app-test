@@ -59,6 +59,7 @@ export function LoginTab() {
             fontFamily: "DMSans_400Regular",
             backgroundColor: theme.background,
             borderColor: theme.line,
+            color: theme.body,
           }}
         />
 
@@ -73,6 +74,7 @@ export function LoginTab() {
             fontFamily: "DMSans_400Regular",
             backgroundColor: theme.background,
             borderColor: theme.line,
+            color: theme.body,
           }}
         />
 

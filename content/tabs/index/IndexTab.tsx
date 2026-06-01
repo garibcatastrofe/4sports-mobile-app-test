@@ -228,7 +228,7 @@ export function IndexTab() {
           showsHorizontalScrollIndicator={false}
           renderItem={({ item }) => (
             <View
-              className="relative w-64 overflow-hidden rounded-2xl"
+              className="relative overflow-hidden w-80 rounded-2xl"
               style={{ backgroundColor: theme.card }}
             >
               <Image

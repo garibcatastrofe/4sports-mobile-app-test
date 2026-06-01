@@ -69,7 +69,7 @@ export function NotificationsTab() {
           {notifications.map((n, i) => (
             <View
               key={i}
-              className="flex flex-row items-center justify-between gap-4 p-6 border-b"
+              className={`flex flex-row items-center justify-between gap-4 border-b ${i === 0 ? "px-6 pb-6" : "p-6"}`}
               style={{ borderColor: theme.line }}
             >
               <View className="flex flex-row items-center gap-4">

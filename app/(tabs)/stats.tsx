@@ -1,10 +1,6 @@
-import { Text } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
+/* COMPONENTS */
+import { StatsTab } from "@/content/tabs/stats/StatsTab";
 
 export default function StatsScreen() {
-  return (
-    <SafeAreaView className="flex-1">
-      <Text>Stats</Text>
-    </SafeAreaView>
-  );
+  return <StatsTab />;
 }

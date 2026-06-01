@@ -59,6 +59,7 @@ export function RegisterTab() {
             fontFamily: "DMSans_400Regular",
             backgroundColor: theme.background,
             borderColor: theme.line,
+            color: theme.body,
           }}
         />
 
@@ -73,6 +74,7 @@ export function RegisterTab() {
             fontFamily: "DMSans_400Regular",
             backgroundColor: theme.background,
             borderColor: theme.line,
+            color: theme.body,
           }}
         />
 
@@ -87,6 +89,7 @@ export function RegisterTab() {
             fontFamily: "DMSans_400Regular",
             backgroundColor: theme.background,
             borderColor: theme.line,
+            color: theme.body,
           }}
         />
 
@@ -102,7 +105,7 @@ export function RegisterTab() {
             className="font-semibold"
             style={{ color: theme.primary_text, fontFamily: "DMSans_700Bold" }}
           >
-            Ingresar
+            Registrar
           </TextApp>
         </Pressable>
 
