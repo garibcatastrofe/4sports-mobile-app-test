@@ -26,6 +26,7 @@ import { LoaderPinwheel, MapPin } from "lucide-react-native";
 import { router } from "expo-router";
 
 /* THEME */
+import { TextTitle } from "@/content/ui/TextTitle";
 import { useTheme } from "@/theme/ThemeContext";
 
 const teams: {
@@ -128,13 +129,10 @@ export function IndexTab() {
         contentContainerClassName="flex-col gap-4"
       >
         {/* SALUDO */}
-        <TextApp className="mx-6 mb-2 text-4xl">
+        <TextTitle className="mx-6 mb-2 text-4xl">
           Hola
-          <TextApp style={{ color: theme.primary }} className="font-bold">
-            {" "}
-            Julián
-          </TextApp>
-        </TextApp>
+          <TextTitle style={{ color: theme.primary }}> Julián</TextTitle>
+        </TextTitle>
 
         {/* EQUIPOS */}
         <TextApp className="mx-6 text-xl">Mis equipos</TextApp>

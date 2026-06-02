@@ -25,7 +25,7 @@ function RootNavigator() {
             headerShadowVisible: false,
             headerTitle: "Perfil",
             headerTintColor: theme.ink,
-            headerTitleStyle: { fontFamily: "DMSans_400Regular" },
+            headerTitleStyle: { fontFamily: "BebasNeue_400Regular" },
             headerLeft: () => (
               <Pressable
                 onPress={() => router.back()}
@@ -46,7 +46,7 @@ function RootNavigator() {
             headerShadowVisible: false,
             headerTitle: "Perfil",
             headerTintColor: theme.ink,
-            headerTitleStyle: { fontFamily: "DMSans_400Regular" },
+            headerTitleStyle: { fontFamily: "BebasNeue_400Regular" },
             headerLeft: () => (
               <Pressable
                 onPress={() => router.back()}
@@ -67,7 +67,7 @@ function RootNavigator() {
             headerShadowVisible: false,
             headerTitle: "Torneo",
             headerTintColor: theme.ink,
-            headerTitleStyle: { fontFamily: "DMSans_400Regular" },
+            headerTitleStyle: { fontFamily: "BebasNeue_400Regular" },
             headerLeft: () => (
               <Pressable
                 onPress={() => router.back()}
@@ -88,7 +88,7 @@ function RootNavigator() {
             headerShadowVisible: false,
             headerTitle: "Equipo",
             headerTintColor: theme.ink,
-            headerTitleStyle: { fontFamily: "DMSans_400Regular" },
+            headerTitleStyle: { fontFamily: "BebasNeue_400Regular" },
             headerLeft: () => (
               <Pressable
                 onPress={() => router.back()}

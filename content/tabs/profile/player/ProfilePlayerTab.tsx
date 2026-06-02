@@ -38,9 +38,6 @@ export function ProfilePlayerTab() {
         style={{ backgroundColor: theme.surface }}
       >
         <InputImage />
-        {/* <View className="absolute -translate-x-1/2 rounded-full left-1/2 -bottom-1/2">
-          
-        </View> */}
       </View>
 
       <TextApp className="text-3xl text-center">Julián López</TextApp>

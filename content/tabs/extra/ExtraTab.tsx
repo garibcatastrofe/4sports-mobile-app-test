@@ -3,6 +3,7 @@ import { useTheme } from "@/theme/ThemeContext";
 import { Image, ScrollView, Switch, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 /* FONTS */
+import { TextTitle } from "@/content/ui/TextTitle";
 import { BebasNeue_400Regular } from "@expo-google-fonts/bebas-neue";
 import {
   DMSans_400Regular,
@@ -35,7 +36,7 @@ export function ExtraTab() {
         className="flex-1 py-6"
         contentContainerClassName="flex-col gap-4"
       >
-        <TextApp className="mx-6 mb-2 text-4xl">Perfil</TextApp>
+        <TextTitle className="mx-6 mb-2 text-4xl">Perfil</TextTitle>
 
         <View className="flex flex-row items-center gap-4 px-6 mb-4">
           <Image

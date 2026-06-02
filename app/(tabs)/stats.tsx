@@ -1,6 +1,6 @@
 /* COMPONENTS */
-import { StatsTab } from "@/content/tabs/stats/StatsTab";
+import { StastTab } from "@/content/tabs/stats/StatsTab";
 
 export default function StatsScreen() {
-  return <StatsTab />;
+  return <StastTab />;
 }
